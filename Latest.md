@@ -16,8 +16,7 @@
 
 [artifacts/win64-lgpl-shared-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2020-09-30-21-28/artifacts/win64-lgpl-shared-4.3.txt)
 
-[artifacts/win64-lgpl-shared-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2020-09-30-21-28/artifacts/win64-lgpl-shared-
-vulkan.txt)
+[artifacts/win64-lgpl-shared-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2020-09-30-21-28/artifacts/win64-lgpl-shared-vulkan.txt)
 
 [artifacts/win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2020-09-30-21-28/artifacts/win64-lgpl-shared.txt)
 
