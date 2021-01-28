@@ -1,25 +1,25 @@
 # Latest Autobuilds
 
-[win64-gpl-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-gpl-4.3.zip)
+[win64-gpl-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-gpl-4.3.zip)
 
-[win64-gpl-shared-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-gpl-shared-4.3.zip)
+[win64-gpl-shared-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-gpl-shared-4.3.zip)
 
-[win64-gpl-shared-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-gpl-shared-vulkan.zip)
+[win64-gpl-shared-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-gpl-shared-vulkan.zip)
 
-[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-gpl-shared.zip)
 
-[win64-gpl-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-gpl-vulkan.zip)
+[win64-gpl-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-gpl-vulkan.zip)
 
-[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-gpl.zip)
+[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-gpl.zip)
 
-[win64-lgpl-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-lgpl-4.3.zip)
+[win64-lgpl-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-lgpl-4.3.zip)
 
-[win64-lgpl-shared-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-lgpl-shared-4.3.zip)
+[win64-lgpl-shared-4.3](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-n4.3.1-30-g666d2fc6e2-win64-lgpl-shared-4.3.zip)
 
-[win64-lgpl-shared-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-lgpl-shared-vulkan.zip)
+[win64-lgpl-shared-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-lgpl-shared-vulkan.zip)
 
-[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-lgpl-shared.zip)
 
-[win64-lgpl-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-lgpl-vulkan.zip)
+[win64-lgpl-vulkan](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-lgpl-vulkan.zip)
 
-[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-27-13-16/ffmpeg-N-100851-g9f38fac053-win64-lgpl.zip)
+[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-01-28-12-47/ffmpeg-N-100856-geccc7971c2-win64-lgpl.zip)
