@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[win64-gpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-n4.4-10-g75c3969292-win64-gpl-4.4.zip)
+[win64-gpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-n4.4-10-g75c3969292-win64-gpl-4.4.zip)
 
-[win64-gpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-n4.4-10-g75c3969292-win64-gpl-shared-4.4.zip)
+[win64-gpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-n4.4-10-g75c3969292-win64-gpl-shared-4.4.zip)
 
-[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-N-102461-g8649f5dca6-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-N-102462-gf8d910e90f-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-N-102461-g8649f5dca6-win64-gpl.zip)
+[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-N-102462-gf8d910e90f-win64-gpl.zip)
 
-[win64-lgpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-n4.4-10-g75c3969292-win64-lgpl-4.4.zip)
+[win64-lgpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-n4.4-10-g75c3969292-win64-lgpl-4.4.zip)
 
-[win64-lgpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-n4.4-10-g75c3969292-win64-lgpl-shared-4.4.zip)
+[win64-lgpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-n4.4-10-g75c3969292-win64-lgpl-shared-4.4.zip)
 
-[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-N-102461-g8649f5dca6-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-N-102462-gf8d910e90f-win64-lgpl-shared.zip)
 
-[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-09-12-33/ffmpeg-N-102461-g8649f5dca6-win64-lgpl.zip)
+[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-05-10-12-35/ffmpeg-N-102462-gf8d910e90f-win64-lgpl.zip)
