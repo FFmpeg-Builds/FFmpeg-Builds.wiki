@@ -1,33 +1,33 @@
 # Latest Autobuilds
 
-[linux64-gpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-gpl-4.4.tar.xz)
+[linux64-gpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-gpl-4.4.tar.xz)
 
-[linux64-gpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-gpl-shared-4.4.tar.xz)
+[linux64-gpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-gpl-shared-4.4.tar.xz)
 
-[linux64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-linux64-gpl.tar.xz)
 
-[linux64-lgpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-lgpl-4.4.tar.xz)
+[linux64-lgpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-lgpl-4.4.tar.xz)
 
-[linux64-lgpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-lgpl-shared-4.4.tar.xz)
+[linux64-lgpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-linux64-lgpl-shared-4.4.tar.xz)
 
-[linux64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-linux64-lgpl-shared.tar.xz)
+[linux64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-linux64-lgpl-shared.tar.xz)
 
-[linux64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-linux64-lgpl.tar.xz)
+[linux64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-linux64-lgpl.tar.xz)
 
-[win64-gpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-win64-gpl-4.4.zip)
+[win64-gpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-win64-gpl-4.4.zip)
 
-[win64-gpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-win64-gpl-shared-4.4.zip)
+[win64-gpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-win64-gpl-shared-4.4.zip)
 
-[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-win64-gpl.zip)
+[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-win64-gpl.zip)
 
-[win64-lgpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-win64-lgpl-4.4.zip)
+[win64-lgpl-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-win64-lgpl-4.4.zip)
 
-[win64-lgpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-n4.4-79-gde1132a891-win64-lgpl-shared-4.4.zip)
+[win64-lgpl-shared-4.4](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-n4.4-79-gde1132a891-win64-lgpl-shared-4.4.zip)
 
-[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-win64-lgpl-shared.zip)
 
-[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-24-12-36/ffmpeg-N-103060-g88b6342c2b-win64-lgpl.zip)
+[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2021-07-25-12-36/ffmpeg-N-103072-g6f0f7bc7fe-win64-lgpl.zip)
