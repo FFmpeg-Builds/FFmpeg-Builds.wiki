@@ -1,97 +1,97 @@
 # Latest Autobuilds
 
-[linux64-gpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-gpl-5.1.tar.xz)
+[linux64-gpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-gpl-5.1.tar.xz)
 
-[linux64-gpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-gpl-6.1.tar.xz)
+[linux64-gpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-gpl-6.1.tar.xz)
 
-[linux64-gpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linux64-gpl-7.1.tar.xz)
+[linux64-gpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linux64-gpl-7.1.tar.xz)
 
-[linux64-gpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-gpl-shared-5.1.tar.xz)
+[linux64-gpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-gpl-shared-5.1.tar.xz)
 
-[linux64-gpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-gpl-shared-6.1.tar.xz)
+[linux64-gpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-gpl-shared-6.1.tar.xz)
 
-[linux64-gpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linux64-gpl-shared-7.1.tar.xz)
+[linux64-gpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linux64-gpl-shared-7.1.tar.xz)
 
-[linux64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linux64-gpl.tar.xz)
 
-[linux64-lgpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-lgpl-5.1.tar.xz)
+[linux64-lgpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-lgpl-5.1.tar.xz)
 
-[linux64-lgpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-lgpl-6.1.tar.xz)
+[linux64-lgpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-lgpl-6.1.tar.xz)
 
-[linux64-lgpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linux64-lgpl-7.1.tar.xz)
+[linux64-lgpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linux64-lgpl-7.1.tar.xz)
 
-[linux64-lgpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-lgpl-shared-5.1.tar.xz)
+[linux64-lgpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linux64-lgpl-shared-5.1.tar.xz)
 
-[linux64-lgpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-lgpl-shared-6.1.tar.xz)
+[linux64-lgpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linux64-lgpl-shared-6.1.tar.xz)
 
-[linux64-lgpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linux64-lgpl-shared-7.1.tar.xz)
+[linux64-lgpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linux64-lgpl-shared-7.1.tar.xz)
 
-[linux64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linux64-lgpl-shared.tar.xz)
+[linux64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linux64-lgpl-shared.tar.xz)
 
-[linux64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linux64-lgpl.tar.xz)
+[linux64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linux64-lgpl.tar.xz)
 
-[linuxarm64-gpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-gpl-5.1.tar.xz)
+[linuxarm64-gpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-gpl-5.1.tar.xz)
 
-[linuxarm64-gpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-gpl-6.1.tar.xz)
+[linuxarm64-gpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-gpl-6.1.tar.xz)
 
-[linuxarm64-gpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-gpl-7.1.tar.xz)
+[linuxarm64-gpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-gpl-7.1.tar.xz)
 
-[linuxarm64-gpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-gpl-shared-5.1.tar.xz)
+[linuxarm64-gpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-gpl-shared-5.1.tar.xz)
 
-[linuxarm64-gpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-gpl-shared-6.1.tar.xz)
+[linuxarm64-gpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-gpl-shared-6.1.tar.xz)
 
-[linuxarm64-gpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-gpl-shared-7.1.tar.xz)
+[linuxarm64-gpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-gpl-shared-7.1.tar.xz)
 
-[linuxarm64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linuxarm64-gpl-shared.tar.xz)
+[linuxarm64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linuxarm64-gpl-shared.tar.xz)
 
-[linuxarm64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linuxarm64-gpl.tar.xz)
 
-[linuxarm64-lgpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-lgpl-5.1.tar.xz)
+[linuxarm64-lgpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-lgpl-5.1.tar.xz)
 
-[linuxarm64-lgpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-lgpl-6.1.tar.xz)
+[linuxarm64-lgpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-lgpl-6.1.tar.xz)
 
-[linuxarm64-lgpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-lgpl-7.1.tar.xz)
+[linuxarm64-lgpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-lgpl-7.1.tar.xz)
 
-[linuxarm64-lgpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-lgpl-shared-5.1.tar.xz)
+[linuxarm64-lgpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-linuxarm64-lgpl-shared-5.1.tar.xz)
 
-[linuxarm64-lgpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-lgpl-shared-6.1.tar.xz)
+[linuxarm64-lgpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-linuxarm64-lgpl-shared-6.1.tar.xz)
 
-[linuxarm64-lgpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-lgpl-shared-7.1.tar.xz)
+[linuxarm64-lgpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-linuxarm64-lgpl-shared-7.1.tar.xz)
 
-[linuxarm64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linuxarm64-lgpl-shared.tar.xz)
+[linuxarm64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linuxarm64-lgpl-shared.tar.xz)
 
-[linuxarm64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-linuxarm64-lgpl.tar.xz)
+[linuxarm64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-linuxarm64-lgpl.tar.xz)
 
-[win64-gpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-gpl-5.1.zip)
+[win64-gpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-gpl-5.1.zip)
 
-[win64-gpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-gpl-6.1.zip)
+[win64-gpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-gpl-6.1.zip)
 
-[win64-gpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-win64-gpl-7.1.zip)
+[win64-gpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-win64-gpl-7.1.zip)
 
-[win64-gpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-gpl-shared-5.1.zip)
+[win64-gpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-gpl-shared-5.1.zip)
 
-[win64-gpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-gpl-shared-6.1.zip)
+[win64-gpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-gpl-shared-6.1.zip)
 
-[win64-gpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-win64-gpl-shared-7.1.zip)
+[win64-gpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-win64-gpl-shared-7.1.zip)
 
-[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-win64-gpl.zip)
+[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-win64-gpl.zip)
 
-[win64-lgpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-lgpl-5.1.zip)
+[win64-lgpl-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-lgpl-5.1.zip)
 
-[win64-lgpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-lgpl-6.1.zip)
+[win64-lgpl-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-lgpl-6.1.zip)
 
-[win64-lgpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-win64-lgpl-7.1.zip)
+[win64-lgpl-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-win64-lgpl-7.1.zip)
 
-[win64-lgpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-lgpl-shared-5.1.zip)
+[win64-lgpl-shared-5.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n5.1.6-11-gcde3c5fc0c-win64-lgpl-shared-5.1.zip)
 
-[win64-lgpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-lgpl-shared-6.1.zip)
+[win64-lgpl-shared-6.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n6.1.2-16-g30cd0d7bd0-win64-lgpl-shared-6.1.zip)
 
-[win64-lgpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-n7.1-62-gb168ed9b14-win64-lgpl-shared-7.1.zip)
+[win64-lgpl-shared-7.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-n7.1-62-gb168ed9b14-win64-lgpl-shared-7.1.zip)
 
-[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-win64-lgpl-shared.zip)
 
-[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-12-31-13-02/ffmpeg-N-118197-gbb85423142-win64-lgpl.zip)
+[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-01-13-03/ffmpeg-N-118205-gd3aa99a4f4-win64-lgpl.zip)
