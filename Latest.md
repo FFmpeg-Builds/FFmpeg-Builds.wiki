@@ -1,97 +1,97 @@
 # Latest Autobuilds
 
-[linux64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linux64-gpl-8.1.tar.xz)
+[linux64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linux64-gpl-8.1.tar.xz)
 
-[linux64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-gpl-9.0.tar.xz)
+[linux64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-gpl-9.0.tar.xz)
 
-[linux64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linux64-gpl-shared-8.1.tar.xz)
+[linux64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linux64-gpl-shared-8.1.tar.xz)
 
-[linux64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-gpl-shared-9.0.tar.xz)
+[linux64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-gpl-shared-9.0.tar.xz)
 
-[linux64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linux64-gpl.tar.xz)
 
-[linux64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linux64-lgpl-8.1.tar.xz)
+[linux64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linux64-lgpl-8.1.tar.xz)
 
-[linux64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-lgpl-9.0.tar.xz)
+[linux64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-lgpl-9.0.tar.xz)
 
-[linux64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linux64-lgpl-shared-8.1.tar.xz)
+[linux64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linux64-lgpl-shared-8.1.tar.xz)
 
-[linux64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-lgpl-shared-9.0.tar.xz)
+[linux64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linux64-lgpl-shared-9.0.tar.xz)
 
-[linux64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linux64-lgpl-shared.tar.xz)
+[linux64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linux64-lgpl-shared.tar.xz)
 
-[linux64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linux64-lgpl.tar.xz)
+[linux64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linux64-lgpl.tar.xz)
 
-[linuxarm64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-gpl-8.1.tar.xz)
+[linuxarm64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-gpl-8.1.tar.xz)
 
-[linuxarm64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-gpl-9.0.tar.xz)
+[linuxarm64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-gpl-9.0.tar.xz)
 
-[linuxarm64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-gpl-shared-8.1.tar.xz)
+[linuxarm64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-gpl-shared-8.1.tar.xz)
 
-[linuxarm64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-gpl-shared-9.0.tar.xz)
+[linuxarm64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-gpl-shared-9.0.tar.xz)
 
-[linuxarm64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linuxarm64-gpl-shared.tar.xz)
+[linuxarm64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linuxarm64-gpl-shared.tar.xz)
 
-[linuxarm64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linuxarm64-gpl.tar.xz)
 
-[linuxarm64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-lgpl-8.1.tar.xz)
+[linuxarm64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-lgpl-8.1.tar.xz)
 
-[linuxarm64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-lgpl-9.0.tar.xz)
+[linuxarm64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-lgpl-9.0.tar.xz)
 
-[linuxarm64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-lgpl-shared-8.1.tar.xz)
+[linuxarm64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-linuxarm64-lgpl-shared-8.1.tar.xz)
 
-[linuxarm64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-lgpl-shared-9.0.tar.xz)
+[linuxarm64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-linuxarm64-lgpl-shared-9.0.tar.xz)
 
-[linuxarm64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linuxarm64-lgpl-shared.tar.xz)
+[linuxarm64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linuxarm64-lgpl-shared.tar.xz)
 
-[linuxarm64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-linuxarm64-lgpl.tar.xz)
+[linuxarm64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-linuxarm64-lgpl.tar.xz)
 
-[win64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-win64-gpl-8.1.zip)
+[win64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-win64-gpl-8.1.zip)
 
-[win64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-win64-gpl-9.0.zip)
+[win64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-win64-gpl-9.0.zip)
 
-[win64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-win64-gpl-shared-8.1.zip)
+[win64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-win64-gpl-shared-8.1.zip)
 
-[win64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-win64-gpl-shared-9.0.zip)
+[win64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-win64-gpl-shared-9.0.zip)
 
-[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-win64-gpl.zip)
+[win64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-win64-gpl.zip)
 
-[win64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-win64-lgpl-8.1.zip)
+[win64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-win64-lgpl-8.1.zip)
 
-[win64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-win64-lgpl-9.0.zip)
+[win64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-win64-lgpl-9.0.zip)
 
-[win64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-win64-lgpl-shared-8.1.zip)
+[win64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-win64-lgpl-shared-8.1.zip)
 
-[win64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-win64-lgpl-shared-9.0.zip)
+[win64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-win64-lgpl-shared-9.0.zip)
 
-[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-win64-lgpl-shared.zip)
 
-[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-win64-lgpl.zip)
+[win64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-win64-lgpl.zip)
 
-[winarm64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-gpl-8.1.zip)
+[winarm64-gpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-gpl-8.1.zip)
 
-[winarm64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-gpl-9.0.zip)
+[winarm64-gpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-gpl-9.0.zip)
 
-[winarm64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-gpl-shared-8.1.zip)
+[winarm64-gpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-gpl-shared-8.1.zip)
 
-[winarm64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-gpl-shared-9.0.zip)
+[winarm64-gpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-gpl-shared-9.0.zip)
 
-[winarm64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-winarm64-gpl-shared.zip)
+[winarm64-gpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-winarm64-gpl-shared.zip)
 
-[winarm64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-winarm64-gpl.zip)
+[winarm64-gpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-winarm64-gpl.zip)
 
-[winarm64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-lgpl-8.1.zip)
+[winarm64-lgpl-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-lgpl-8.1.zip)
 
-[winarm64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-lgpl-9.0.zip)
+[winarm64-lgpl-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-lgpl-9.0.zip)
 
-[winarm64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-lgpl-shared-8.1.zip)
+[winarm64-lgpl-shared-8.1](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n8.1.3-14-g330caae0c1-winarm64-lgpl-shared-8.1.zip)
 
-[winarm64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-lgpl-shared-9.0.zip)
+[winarm64-lgpl-shared-9.0](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-n9.0.2-22-g46d8f462ee-winarm64-lgpl-shared-9.0.zip)
 
-[winarm64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-winarm64-lgpl-shared.zip)
+[winarm64-lgpl-shared](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-winarm64-lgpl-shared.zip)
 
-[winarm64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-03-18-14/ffmpeg-N-127142-g12b7b9891b-winarm64-lgpl.zip)
+[winarm64-lgpl](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-04-20-51/ffmpeg-N-127197-gf0c2c00a62-winarm64-lgpl.zip)
